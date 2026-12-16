@@ -1,0 +1,2 @@
+ALTER TABLE public.operations
+ADD COLUMN is_edited BOOLEAN NOT NULL DEFAULT FALSE;
